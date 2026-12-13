@@ -34,7 +34,7 @@ All values in [examples](examples) are placeholders (`abc123`, `01012345678`). T
 ## Gaps (not documented, not invented here)
 Error response format for these endpoints, rate limits, how a USSD result is delivered after `pending` (polling endpoint or webhook), SIM slot values beyond `1`, plan requirements. See [DOCUMENTATION_GAPS.md](DOCUMENTATION_GAPS.md).
 
-WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201030741766 · info@whats360.live · https://whats360.live
+WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201234567890 · info@whats360.live · https://whats360.live
 
 ## Dashboard links (account login required)
 These pages open inside your whats360.live account. They are links supplied by the owner and are not public documentation:
