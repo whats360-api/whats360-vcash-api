@@ -34,7 +34,7 @@ All values in [examples](examples) are placeholders (`abc123`, `01012345678`). T
 ## Gaps (not documented, not invented here)
 Error response format for these endpoints, rate limits, how a USSD result is delivered after `pending` (polling endpoint or webhook), SIM slot values beyond `1`, plan requirements. See [DOCUMENTATION_GAPS.md](DOCUMENTATION_GAPS.md).
 
-WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201234567890 · info@whats360.live · https://whats360.live
+WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201030741766 · info@whats360.live · https://whats360.live
 
 ## Dashboard links (account login required)
 These pages open inside your whats360.live account. They are links supplied by the owner and are not public documentation:
@@ -64,3 +64,8 @@ Source: whats360.live dashboard "VCash user guide" page, seen in a dashboard PDF
 Steps 6 to 10 come from the owner-supplied "VCash user guide" PDF (Telegram upload, Nov 2026). Dashboard behaviour as described there, not tested.
 
 This reads wallet notification SMS on your own device. It is not bank or provider verification.
+
+## Contact / التواصل
+
+- Whats360 business WhatsApp: **+201030741766**
+- WhatsApp link: **https://wa.me/201030741766**
